@@ -1,0 +1,15 @@
+{
+  "name": "hims-backend",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "services/*"
+  ],
+  "scripts": {
+    "start": "concurrently \"npm run start --workspace masters\" \"npm run start --workspace opd\" \"npm run start --workspace ipd\" \"npm run start --workspace billing\" \"npm run start --workspace nursing-station\" \"npm run start --workspace lab\" \"npm run start --workspace pharmacy\" \"npm run start --workspace radiology\"",
+    "dev": "npm run start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
