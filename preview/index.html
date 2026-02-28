@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HIMS Analytics Dashboard Preview</title>
+  <style>
+    body{margin:0;font-family:Inter,Arial,sans-serif;background:#f4f7fb;color:#123}
+    .layout{display:grid;grid-template-columns:280px 1fr;min-height:100vh}
+    .sidebar{background:linear-gradient(180deg,#0f4c81,#123a67);color:#fff;padding:24px}
+    .nav{display:block;padding:10px 12px;border-radius:8px;margin-bottom:8px;background:#1d5f97}
+    .content{padding:24px}
+    .hero,.card{background:#fff;border-radius:12px;padding:16px;box-shadow:0 8px 20px rgba(16,42,67,.08)}
+    .grid{display:grid;gap:12px}
+    .kpis{margin-top:14px;grid-template-columns:repeat(4,1fr)}
+    .analytics{margin-top:14px;grid-template-columns:repeat(3,1fr)}
+    .bars{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;align-items:end;height:140px}
+    .bar{background:linear-gradient(180deg,#63b3ed,#0f4c81);border-radius:6px}
+    .p{height:10px;background:#e8edf3;border-radius:999px;overflow:hidden}.pf{height:10px;background:#0f4c81}
+    .split{margin-top:14px;grid-template-columns:1.5fr 1fr}
+    table{width:100%;border-collapse:collapse} th,td{padding:8px;border-bottom:1px solid #e8edf3;text-align:left}
+  </style>
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <h2>HIMS</h2>
+    <p>Healthcare Information Management System</p>
+    <div class="nav">🏥 Dashboard</div>
+    <div>🗂️ Masters</div><div>🩺 OPD</div><div>🛏️ IPD</div><div>💳 Billing</div>
+  </aside>
+  <main class="content">
+    <section class="hero"><h2>HIMS Command Center</h2><p>Live analytics for hospital operations and clinical workflow.</p></section>
+    <section class="grid kpis">
+      <article class="card"><h3>182</h3><p>Today OPD Visits</p></article>
+      <article class="card"><h3>76%</h3><p>IPD Occupancy</p></article>
+      <article class="card"><h3>41m</h3><p>Lab Turnaround</p></article>
+      <article class="card"><h3>₹4.8L</h3><p>Daily Collections</p></article>
+    </section>
+    <section class="grid analytics">
+      <article class="card"><h3>Weekly Patient Flow</h3><div class="bars"><div class="bar" style="height:60%"></div><div class="bar" style="height:72%"></div><div class="bar" style="height:69%"></div><div class="bar" style="height:81%"></div><div class="bar" style="height:88%"></div><div class="bar" style="height:79%"></div><div class="bar" style="height:66%"></div></div></article>
+      <article class="card"><h3>Department Load</h3><p>Emergency 88%</p><div class="p"><div class="pf" style="width:88%"></div></div><p>General 76%</p><div class="p"><div class="pf" style="width:76%"></div></div><p>ICU 69%</p><div class="p"><div class="pf" style="width:69%"></div></div></article>
+      <article class="card"><h3>Revenue Mix</h3><p>Insurance 52% | Cash 31% | Corporate 17%</p></article>
+    </section>
+    <section class="grid split">
+      <article class="card"><h3>Recent Events</h3><table><tr><th>Time</th><th>Module</th><th>Activity</th></tr><tr><td>10:05</td><td>OPD</td><td>42 consultations completed</td></tr><tr><td>10:18</td><td>Lab</td><td>17 reports published</td></tr></table></article>
+      <article class="card"><h3>Modules</h3><p>Masters, OPD, IPD, Billing, Nursing Station, Lab, Pharmacy, Radiology</p></article>
+    </section>
+  </main>
+</div>
+</body>
+</html>
